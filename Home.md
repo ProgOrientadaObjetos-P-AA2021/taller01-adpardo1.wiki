@@ -1,8 +1,13 @@
 Universidad Técnica Particular de Loja
+
 Nombre: Angel David Pardo Correa
+
 Tipos de diagramas UML
+
 Los diagramas del Lenguaje Unificado de Modelado(UML en ingles) son representaciones gráficas que muestran de forma parcial un sistema de información, en proceso de desarrollo o terminado.
+
 Los diagramas UML se dividen en dos grupos
+
 1. Diagramas de estructuras
 * Diagrama de clases: Un diagrama que sirve para visualizar las relaciones entre las clases que involucran el sistema
 * Diagrama de objeto: Usan un subconjunto de elementos de un diagrama de clase para relacionar las instancias de las 
