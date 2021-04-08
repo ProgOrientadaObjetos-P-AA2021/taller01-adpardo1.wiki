@@ -25,8 +25,12 @@ Los diagramas UML se dividen en dos grupos
 > Diagrama de tiempos: Se centran en las condiciones que cambian dentro y entre las líneas de vida a lo largo de un eje de tiempo lineal.
 > Diagrama global de interacciones: Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
 
+
 Bibliografia
 
+
 Todos los diagramas UML. Teoría y ejemplos. (2020, 16 agosto). DiagramasUML.com. https://diagramasuml.com
+
 Escamilla, V. (2014, 25 junio). Los 13 diagramas UML y sus componentes. https://es.slideshare.net/jjgramp/descripcin-general-de-los-13-diagramas-uml-y-sus-componentes
+
 Qué es el lenguaje unificado de modelado (UML). (s. f.). Lucidchart. https://www.lucidchart.com/pages/es/que-es-el-lenguaje-unificado-de-modelado-uml
